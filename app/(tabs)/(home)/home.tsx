@@ -8,8 +8,8 @@ export default function Home() {
   return (
     <View style={{ flex: 1 }}>
       {/* <Header title="Home" showNotification showBack /> */}
-      <EmployeePage />
-      {/* <StudentPage /> */}
+      {/* <EmployeePage /> */}
+      <StudentPage />
     </View>
   );
 }
